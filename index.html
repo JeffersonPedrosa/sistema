@@ -1288,3 +1288,18 @@ function exportarExcel(){
 }
 
 
+
+/* ── Atribuir logos após DOM carregar ── */
+document.addEventListener('DOMContentLoaded', function(){
+  var llt = document.getElementById('logo-login-top');
+  var ltb = document.getElementById('logo-topbar');
+  var lft = document.getElementById('logo-footer');
+  if(llt && typeof LOGO_H_BRANCA !== 'undefined') llt.src = LOGO_H_BRANCA;
+  if(ltb && typeof LOGO_H_VERDE  !== 'undefined') ltb.src = LOGO_H_VERDE;
+  if(lft && typeof LOGO_V_VERDE  !== 'undefined') lft.src = LOGO_V_VERDE;
+});
+
+
+</script>
+</body>
+</html>
