@@ -10,7 +10,7 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
 <!-- SheetJS para exportar Excel -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap');
@@ -1264,7 +1264,7 @@ function exportarExcel(){
     ];
 
     var wb=XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(wb,'Histórico',ws);
+    XLSX.utils.book_append_sheet(wb,'Historico',ws);
 
     var buf=XLSX.write(wb,{type:'array',bookType:'xlsx'});
     var blob=new Blob([buf],{type:'application/octet-stream'});
